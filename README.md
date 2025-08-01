@@ -13,7 +13,7 @@ JPNeO inserts two lightweight neural operators around the standard JPEG codec:
 | Module | Role | Status |
 | :-- | :-- | :-- |
 | **JENO** | Encoder-side operator that learns a perceptual re-mapping before quantization | *pre-trained weights provided* |
-| **JDNO** | Decoder-side operator that removes residual artifacts withour IDCT | *train from scratch* |
+| **JDNO** | Decoder-side operator that removes JPEG artifacts without IDCT | *train from scratch* |
 | **Q θ**  | Learned quantization matrices shared by encoder / decoder | *pre-trained weights provided* |
 
 The resulting *.jpg* bit-streams remain **bit-exactly compatible** with every legacy JPEG decoder.
